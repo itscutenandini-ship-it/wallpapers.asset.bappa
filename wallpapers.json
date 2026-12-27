@@ -1,0 +1,14 @@
+[
+  {
+    "id": "on_1",
+    "title": "Neon Horizon",
+    "category": "AMOLED",
+    "imageUrl": "https://raw.githubusercontent.com/username/repo/main/wallpapers/neon.webp"
+  },
+  {
+    "id": "on_2",
+    "title": "Dark Orbit",
+    "category": "Minimal",
+    "imageUrl": "https://raw.githubusercontent.com/username/repo/main/wallpapers/orbit.webp"
+  }
+]
